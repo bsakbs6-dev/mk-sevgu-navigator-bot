@@ -1,0 +1,5 @@
+.env
+deadlines.json
+__pycache__/
+*.pyc
+_win_ocr.ps1
